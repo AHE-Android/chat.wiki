@@ -6,11 +6,9 @@
 * curl -c cookie.txt https://oursite/a
 * curl -b cookie.txt https://oursite/b
 
-**DOCS**
-DOKUMENTACJA API.
+**DOKUMENTACJA API**
 
 Dostępne Metody.
-
 LOGOWANIE [GET]: http://127.0.0.1:81/PHPv2/login.php
 
 Przykład:
