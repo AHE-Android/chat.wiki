@@ -5,6 +5,7 @@
 * -o, --output <file>, -l
 * curl -c cookie.txt https://oursite/a
 * curl -b cookie.txt https://oursite/b
+
 **DOCS**
 
 
